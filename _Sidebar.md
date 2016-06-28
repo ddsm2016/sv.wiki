@@ -1,1 +1,2 @@
 - 主页
+ - [测试](https://github.com/ddsm2016/sv/wiki/Create-new-page)
